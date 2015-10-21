@@ -14,6 +14,7 @@ List the US you will implement
 ●	#US1
 
       ○	#T1 – 配置APP开发环境
+
       ○	#T2 -  学习使用android studio。
 
 ●	#US2
