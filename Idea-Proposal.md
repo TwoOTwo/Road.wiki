@@ -17,14 +17,14 @@ The 2015 themes are:
 3.	What is your 140-character pitch for this app?
 
 4.	What is/are the problem/s you want to solve?
+       
+       （1）解决了现在公益活动推广范围小的问题
 
-       （1）解决了现在公益活动推广范围小的问题。
+       （2）给想投身公益的公益人提供一个平台
 
-       （2）给想投身公益的公益人提供一个平台。
+       （3）给需要帮助的人们提供帮助
 
-       （3）给需要帮助的人们提供帮助。
-
-       （4）给需要志愿者的活动提供志愿者。
+       （4）给需要志愿者的活动提供志愿者
 
 5.	Who are the users you are targeting?
 
