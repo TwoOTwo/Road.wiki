@@ -1,11 +1,11 @@
 ### Sprint goal
 List the US you will implement
 
-●	 #US1 –  配置APP开发环境和学习使用android studio。
+●	 #US1 –  搭建android APP开发环境和学习使用android studio。
 
-●	#US2 –  完成开始规划的4个界面。
+●	#US2 –  完成开始规划的3个界面，主界面、搜索界面和发现界面。
 
-●	#US3 --  对这4个界面进行连接。
+●	#US3 --  对这3个界面进行连接跳转。
 
 ### Label
         完成基本界面。
