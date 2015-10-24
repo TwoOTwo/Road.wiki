@@ -1,51 +1,70 @@
 ## Sprint goal
-● #US1 – 实现app和数据库连接，例如账号、活动信息的保存
+●	#US1 – 作为一个志愿爱好者，我可以在上面申请充当志愿者
 
-● #US2 – 主要界面内容活动添加
+●       #US2 – 作为一个爱心公益者，我可以在上面对需要帮助的人进行捐款
+
+●       #US3 – 作为一名登录用户，我可以查看我的个人资料、关于我的活动和捐款
 
 ## Label
-    app主要动能的实现
-
+    主界面中剩下两个按钮（志愿者/爱心捐）功能的实现以及个人中心界面的制作以及功能实现
 
 ## Decompose each story into tasks
 
 ● #US1
 
-       ○   #T1 – 查阅数据库连接的资料，实现数据的保存与更新   
+       ○   #T1 – 志愿者界面的设计及制作   
 
-       ○   #T2 – 学习服务器，客户端还有数据库如何实现的知识
+       ○   #T2 – 按钮监听以及数据库的连接
 
 ● #US2
 
-       ○   #T3 – 实现界面的内容活动
+       ○   #T3 – 爱心捐界面的设计及制作   
 
-       ○   #T4 – 学习服务器，客户端还有数据库如何实现的知识
+       ○   #T4 – 按钮监听以及数据库的连接
+
+● #US3
+
+       ○   #T5 – 个人中心界面的设计及制作   
+
+       ○   #T6 – 按钮监听以及数据库的连接
 
 ## Assign the tasks to dev
 
 ● #T1
-       ○   Developer: 杨宝华 李家晴 蓝 评  杨智铭
+       ○   Developer: 李家晴/杨智铭
 
-       ○   Time: 12Hours
+       ○   Time: 4 Hours
 
 
 ● #T2
-       ○   Developer: 杨宝华 李家晴 蓝 评  杨智铭
+       ○   Developer: 杨宝华/蓝评
 
-       ○   Time: 12 Hours 
+       ○   Time: 6 Hours 
 
 
 ● #T3
-       ○   Developer: 杨宝华 李家晴 蓝 评  杨智铭
+       ○   Developer: 杨智铭
 
-       ○   Time: 10 Hours  
+       ○   Time: 4 Hours  
 
 
 ● #T4
 
-       ○   Developer: 杨宝华 李家晴 蓝 评  杨智铭
+       ○   Developer: 杨宝华
 
-       ○   Time: 10 Hours
+       ○   Time: 6 Hours
+
+● #T5
+       ○   Developer: 李家晴
+
+       ○   Time: 4 Hours  
+
+
+● #T6
+
+       ○   Developer: 蓝评
+
+       ○   Time: 6 Hours
 
 
 
