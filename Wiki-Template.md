@@ -12,6 +12,21 @@
 ## Idea Proposal
          [Idea Proposal](https://github.com/TwoOTwo/Road/wiki/Idea-Proposal)
 ## Product Backlog
-         
+         [Product Backlog](https://github.com/TwoOTwo/Road/wiki/Product-Backlog)
+## Architecture &Design
+## Content
+## Scrums
+## Demo & Retrospectives
+## Testing
+## Process description
+## Communications
+## Calendar
+       
+## Tools
+      Adobe Photoshop CS 2015
+      Android Studio
+      github
+      Prezi
+      
          
       
