@@ -2,37 +2,40 @@
 
 ## List the US you will implement
 
-●	#US1 – 做好APP功能和界面的划分以及界面的设计
+●	#US1 – 作为一个注册用户，允许参加某个公益活动
 
-●	#US2 – 完成各个界面且将他们连接起来
+●	#US2 – 作为一名需要帮助的人，我可以在上面发布求助信息
 
-●	#US3 – 为后期APP的制作学习相应知识
+●	#US3 – 作为一个爱心公益者，我可以在上面参与爱心购物
+
+●	#US4 – 作为一个志愿爱好者，我可以在上面申请充当志愿者
+
+●	#US5 – 作为一个爱心公益者，我可以在上面对需要帮助的人进行捐款
 
 ## Label
-        完成功能界面框架。
+       完成主界面以及实现各个按钮（志愿者/爱心购/爱求助/爱活动/爱心捐）的功能
 
 ## Decompose each story into tasks
 
 ●	#US1
 
-      ○	#T1 – 浏览大量的APP界面以及对APP的功能和界面进行划分
+      ○	#T1 – 主界面的设计以及制作
 
-      ○	#T2 - 用相应软件完成界面的效果图以及各个小部件的图片
+      ○	#T2 - 爱活动界面的设计以及制作
+
+      ○	#T3 - 按钮的监听以及连接数据库
 
 ●	#US2
 
-      ○	#T3 – 根据界面的效果图和小部件图片完成发现界面，主界面，搜索界面。
+      ○	#T4 – 爱求助界面的设计及制作
 
-      ○	#T4 – 根据界面的效果图和小部件图片完成登陆界面，个人中心界面。
-
-      ○	#T5 – 根据界面的效果图和小部件图片完成欢迎界面
+      ○	#T5 – 按钮的监听以及连接数据库
 
 ●	#US3
 
-      ○ #T6 – 学习服务器，客户端还有数据库如何实现的知识。
+      ○ #T6 – 爱心购界面的设计及制作
 
-      ○	#T7 - 学习圆形头像如何实现。
-
+      ○	#T7 - 按钮的监听以及连接数据库
 
 ## Assign the tasks to dev
 
@@ -40,37 +43,37 @@
 
       ○	Developer: 李家晴
 
-      ○	Time: 8Hours
+      ○	Time: 4Hours
 
 ●	#T2
 
-      ○	Developer: 李家晴
+      ○	Developer: 杨智铭
 
-      ○	Time: 12 Hours 
+      ○	Time: 4 Hours 
 
 ●	#T3
 
-      ○	Developer: 杨智铭
+      ○	Developer: 蓝评and杨宝华
 
-      ○	Time: 10 Hours  
+      ○	Time: 4 Hours  
 
 ●	#T4
 
-      ○	Developer: 蓝评
+      ○	Developer: 李家晴
 
-      ○	Time: 10 Hours
+      ○	Time: 4 Hours
 
 ●	#T5
 
       ○	Developer: 杨宝华
 
-      ○	Time: 2 Hours
+      ○	Time: 4 Hours
 
 ●	#T6
 
-      ○	Developer: 杨宝华
+      ○	Developer: 杨智铭
 
-      ○	Time: 10 Hours 
+      ○	Time: 4 Hours 
 
 ●	#T7
 
