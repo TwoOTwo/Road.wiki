@@ -2,7 +2,8 @@
      公益汇
 
 # Team
-## Team Members
-              蓝评   李家晴   杨宝华   杨智铭
-## emails and role
-###  member1：蓝评  
+              蓝  评       Scrum Master
+              李家晴       Product Owner
+              杨宝华       Scrum Team
+              杨智铭       Scrum Team
+# Short description of the app
