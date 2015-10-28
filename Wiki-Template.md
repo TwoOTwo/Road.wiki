@@ -2,7 +2,7 @@
 ## App name
      公益汇
 
-## Team
+## Team:程序猿联盟
          蓝  评       Scrum Master
          李家晴       Product Owner
          杨宝华       Scrum Team
@@ -25,10 +25,11 @@
 [Sprint4 planning](https://github.com/TwoOTwo/Road/wiki/Sprint4-planning)
 
 ## Demo & Retrospectives
-      
+
 ## Testing
 ## Process description
 ## Communications
+
 ## Calendar
        
 ## Tools
