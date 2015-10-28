@@ -14,7 +14,7 @@
 ## Product Backlog
 [Product Backlog](https://github.com/TwoOTwo/Road/wiki/Product-Backlog)
 ## Architecture &Design
-## Content
+
 ## Scrums
 [Sprint1 planning](https://github.com/TwoOTwo/Road/wiki/Sprint1-planning)
 
@@ -27,7 +27,7 @@
 ## Demo & Retrospectives
 
 ## Testing
-## Process description
+
 ## Communications
 [Scrum meeting1](https://github.com/TwoOTwo/Road/wiki/Scrum-meeting1)
 
@@ -36,8 +36,7 @@
 [Scrum meeting3](https://github.com/TwoOTwo/Road/wiki/Scrum-meeting3)
 
 [Scrum meeting4](https://github.com/TwoOTwo/Road/wiki/Scrum-meeting4)
-## Calendar
-       
+
 ## Tools
       Adobe Photoshop CS 2015
       Android Studio
