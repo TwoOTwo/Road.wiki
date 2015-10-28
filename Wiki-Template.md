@@ -26,8 +26,6 @@
 
 ## Demo & Retrospectives
 
-## Testing
-
 ## Communications
 [Scrum meeting1](https://github.com/TwoOTwo/Road/wiki/Scrum-meeting1)
 
