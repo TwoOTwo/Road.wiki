@@ -11,6 +11,7 @@
          简单来说，这是一款名为公益汇的公益APP。爱心公益者不仅可以在这个APP上参加公益活动、充当志愿者、捐款购物以及发布求助信息，而且还可以通过完成一定的任务来让相关机构对有需要人人进行捐款、看到往期活动图文、关注时事公益焦点以及在爱心论坛上发表言论等等。
 ## Idea Proposal
          [Idea Proposal](https://github.com/TwoOTwo/Road/wiki/Idea-Proposal)
+[Idea Proposal](https://github.com/TwoOTwo/Road/wiki/Idea-Proposal)
 ## Product Backlog
          [Product Backlog](https://github.com/TwoOTwo/Road/wiki/Product-Backlog)
 ## Architecture &Design
