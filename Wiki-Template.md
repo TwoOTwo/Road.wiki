@@ -17,9 +17,13 @@
 ## Content
 ## Scrums
 [Sprint1 planning](https://github.com/TwoOTwo/Road/wiki/Sprint1-planning)
+
 [Sprint2 planning](https://github.com/TwoOTwo/Road/wiki/Sprint2-planning)
+
 [Sprint3 planning](https://github.com/TwoOTwo/Road/wiki/Sprint3-planning)
+
 [Sprint4 planning](https://github.com/TwoOTwo/Road/wiki/Sprint4-planning)
+
 ## Demo & Retrospectives
       
 ## Testing
