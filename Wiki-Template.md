@@ -13,6 +13,8 @@
 [Idea Proposal](https://github.com/TwoOTwo/Road/wiki/Idea-Proposal)
 ## Product Backlog
 [Product Backlog](https://github.com/TwoOTwo/Road/wiki/Product-Backlog)
+## Requirement valication
+[requirement valication](https://github.com/TwoOTwo/Road/wiki/requirment-validation/_edit)
 ## Architecture &Design
 [Architecture &Design](http://wenku.baidu.com/view/de4f00e3a26925c52dc5bf8a)
 ## Scrums
