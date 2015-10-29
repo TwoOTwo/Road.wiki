@@ -14,7 +14,7 @@
 ## Product Backlog
 [Product Backlog](https://github.com/TwoOTwo/Road/wiki/Product-Backlog)
 ## Requirement valication
-[requirement valication](https://github.com/TwoOTwo/Road/wiki/requirment-validation/_edit)
+[requirement valication](https://github.com/TwoOTwo/Road/wiki/requirment-validation)
 ## Architecture &Design
 [Architecture &Design](http://wenku.baidu.com/view/de4f00e3a26925c52dc5bf8a)
 ## Scrums
